@@ -5,6 +5,9 @@
 *.so
 *.dylib
 
+ARCHITECTURE.md
+CROSSCHECK_REPORT.md
+
 grid_state.json
 
 logs/
